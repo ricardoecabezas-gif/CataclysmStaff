@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "cataclysmstaff:item/cataclysm_staff"
+  },
+  "display": {
+    "thirdperson_righthand": { "rotation": [0, -90, 55], "translation": [0, 6.0, 0.5], "scale": [1.45, 1.45, 1.45] },
+    "thirdperson_lefthand":  { "rotation": [0, 90, -55], "translation": [0, 6.0, 0.5], "scale": [1.45, 1.45, 1.45] },
+    "firstperson_righthand": { "rotation": [0, -90, 25], "translation": [1.4, 4.2, 1.4], "scale": [0.95, 0.95, 0.95] },
+    "firstperson_lefthand":  { "rotation": [0, 90, -25], "translation": [1.4, 4.2, 1.4], "scale": [0.95, 0.95, 0.95] }
+  }
+}
