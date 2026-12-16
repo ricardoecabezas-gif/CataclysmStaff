@@ -1,0 +1,8 @@
+{
+  "item.cataclysmstaff.cataclysm_staff": "Báculo del Cataclismo",
+  "item.cataclysmstaff.cataclysm_staff.tooltip1": "Mantén click derecho para cargar",
+  "item.cataclysmstaff.cataclysm_staff.tooltip2": "Suelta para liberar un cataclismo de 50x50 bloques",
+  "itemGroup.cataclysmstaff": "Báculo del Cataclismo",
+  "subtitles.cataclysmstaff.staff_charge": "El báculo se carga",
+  "subtitles.cataclysmstaff.blast": "Estalla el cataclismo"
+}

@@ -1,0 +1,8 @@
+{
+  "item.cataclysmstaff.cataclysm_staff": "Cataclysm Staff",
+  "item.cataclysmstaff.cataclysm_staff.tooltip1": "Hold right-click to charge",
+  "item.cataclysmstaff.cataclysm_staff.tooltip2": "Release to unleash a 50x50 block cataclysm",
+  "itemGroup.cataclysmstaff": "Cataclysm Staff",
+  "subtitles.cataclysmstaff.staff_charge": "Staff charges",
+  "subtitles.cataclysmstaff.blast": "Cataclysm erupts"
+}

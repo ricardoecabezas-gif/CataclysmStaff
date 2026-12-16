@@ -1,0 +1,10 @@
+{
+  "staff_charge": {
+    "subtitle": "subtitles.cataclysmstaff.staff_charge",
+    "sounds": [ { "name": "cataclysmstaff:staff_charge" } ]
+  },
+  "blast": {
+    "subtitle": "subtitles.cataclysmstaff.blast",
+    "sounds": [ { "name": "cataclysmstaff:blast" } ]
+  }
+}
